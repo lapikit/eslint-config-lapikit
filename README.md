@@ -90,6 +90,7 @@ The following snippet names are recognized as Lapikit reserved snippets and will
 - `prependInner`
 - `appendInner`
 - `children` (with a parameter, for example the attributes of the control of `kit:field`)
+- `option`
 
 ## Known Limitations
 
