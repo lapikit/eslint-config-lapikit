@@ -13,6 +13,7 @@ const LAPIKIT_SNIPPETS = [
   "prependInner",
   "appendInner",
   "children",
+  "option",
 ];
 
 export default [
